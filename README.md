@@ -1,3 +1,5 @@
+<p align="center"><a href="PROGRESS.md"><img src=".github/progress.svg" alt="Project progress: 53%" width="620"></a></p>
+
 # ESP32 Helmet LED Controller
 
 Replaces the stock helmet LEDs with a **WS2812B** (3-wire) strip on a
